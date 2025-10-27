@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pac-Man Game</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <div class="score-container">
+                <div>1UP</div>
+                <div id="score">0</div>
+            </div>
+            <div class="score-container high-score">
+                <div>HIGH SCORE</div>
+                <div id="highScore">0</div>
+            </div>
+            <div class="score-container">
+                <div>2UP</div>
+                <div>00</div>
+            </div>
+        </div>
+        <canvas id="gameCanvas"></canvas>
+        <div id="lives"></div>
+        <div id="readyText" class="ready">READY!</div>
+        <button id="startButton" class="start-button">START GAME</button>
+    </div>
+    <script src="js/maze.js"></script>
+    <script src="js/game_new.js"></script>
+</body>
+</html>
